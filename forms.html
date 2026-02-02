@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+    <form>
+      <fieldset>
+        <table>
+          <legend>Personal details</legend>
+          <tr>
+            <td><label for="fname">First Name </label></td>
+            <td><input type="text" name="fname" id="fname" required /></td>
+          </tr>
+          <tr>
+            <td><label for="sname">Surname</label></td>
+            <td><input type="text" name="fname" id="fname" required /></td>
+          </tr>
+          <tr>
+            <td><label for="Mnumber">Mobile Number</label></td>
+            <td><input type="tel" name="Mnumber" id="Mnumber" required /></td>
+          </tr>
+          <tr>
+            <td><label for="email">Email</label></td>
+            <td><input type="email" name="email" id="email" required /></td>
+          </tr>
+          <tr>
+            <td><label for="password">Password</label></td>
+            <td>
+              <input type="Password" name="password" id="password" required />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="cpassword">Confirm Password</label></td>
+            <td>
+              <input type="password" name="cpassword" id="cpassword" required />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="dob">DOB</label></td>
+            <td><input type="date" name="dob" id="dob" required /></td>
+          </tr>
+          <tr>
+            <td><label for="age">Age</label></td>
+            <td>
+              <input type="number" name="age" id="age" max="70" min="18" />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="gender">Gender</label></td>
+            <td>
+              <input
+                type="radio"
+                name="gender"
+                id="gender"
+                value="Male"
+                required
+              /><label>Male</label>
+              <input
+                type="radio"
+                name="gender"
+                id="gender"
+                value="Female"
+                required
+              /><label>Female</label>
+              <input
+                type="radio"
+                name="gender"
+                id="gender"
+                value="others"
+                required
+              /><label>Others</label>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="selection">Select Country</label></td>
+            <td>
+              <select name="country" id="country">
+                <option value="India">India</option>
+                <option value="Germany">Germany</option>
+                <option value="USA">USA</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="upload">UPLOAD Picture</label></td>
+            <td><input type="file" name="upload" id="upload" required /></td>
+          </tr>
+          <tr>
+            <td><input type="button" value="Reset" required /></td>
+          </tr>
+        </table>
+      </fieldset>
+      <br />
+      <fieldset>
+        <table>
+          <legend>Course Details</legend>
+          <tr>
+            <td><label for="selection">Select Course</label></td>
+            <td>
+              <select name="course" id="course">
+                <option value="Python Full Stack">Python Full Stack</option>
+                <option value="Java">Java</option>
+                <option value="Html">HTML</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="mode">Delivery Mode</label></td>
+            <td>
+              <input
+                type="radio"
+                name="mode"
+                id="mode"
+                value="Online"
+                required
+              /><label>Online</label>
+              <input
+                type="radio"
+                name="mode"
+                id="mode"
+                value="Offline"
+                required
+              /><label>Offline</label>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="insname">Institute Name:</label></td>
+            <td>
+              <input
+                type="text"
+                name="insname"
+                id="insname"
+                value="Tap Academy"
+                srequired
+              />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="comments">Comments</label><br />
+              <textarea style="resize: none" rows="5" col="100"> </textarea>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+      <br />
+      <input type="submit" value="submit" />
+    </form>
+  </body>
+</html>
